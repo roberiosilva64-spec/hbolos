@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<link rel="shortcut icon" type="image/png" href="‪C:\Users\Estudante\Desktop\Hbolos\logo.png">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HBOLOS CASEIROS - Loja de Bolos - By Hemily Cavalcante</title>
+
+    <style>
+        /* Estilo geral */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #d2691e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+  font-size: 4rem;
+  font-weight: 900;
+  /* Cria o fundo colorido */
+  background: linear-gradient(45deg, #ff007f, #7f00ff);
+  /* Recorta o fundo no formato das letras */
+  -webkit-background-clip: text;
+  background-clip: text;
+  /* Torna a cor original do texto transparente */
+  -webkit-text-fill-color: transparent;
+}
+
+        h2 {
+            color: #d2691e;
+            border-bottom: 3px solid #d2691e;
+            padding-bottom: 5px;
+        }
+
+        /* Conteúdo */
+        main {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* Lista */
+        ul {
+            background-color: #ffe4c4;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        ul li {
+            font-size: 18px;
+            margin: 10px 0;
+            color: #8b4513;
+        }
+
+        /* Imagens */
+        .galeria {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .galeria img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 4px solid #d2691e;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Tabela */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 2px solid #d2691e;
+        }
+
+        th {
+            background-color: #d2691e;
+            color: white;
+            padding: 12px;
+        }
+
+        td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background-color: #fff0e0;
+        }
+
+        /* Formulário */
+        form {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+            margin-top: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 2px solid #d2691e;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #d2691e;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            margin-top: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #a0522d;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #d2691e;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>HBOLOS CASEIROS</h1>
+        <p>Os melhores bolos da cidade - By Hemily Cavalcante</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Nossos Sabores</h2>
+            <ul>
+                <li>Bolo de Chocolate</li>
+                <li>Bolo de Morango</li>
+                <li>Bolo Red Velvet</li>
+                <li>Bolo de Cenoura</li>
+                <li>Bolo de Limão</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Galeria de Bolos</h2>
+
+            <div class="galeria">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Bolo de Chocolate">
+
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=600" alt="Bolo Decorado">
+
+                <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600" alt="Bolo de Morango">
+            </div>
+        </section>
+
+        <section>
+            <h2>Tabela de Preços</h2>
+
+            <table>
+                <tr>
+                    <th>Bolo</th>
+                    <th>Tamanho</th>
+                    <th>Preço</th>
+                </tr>
+
+                <tr>
+                    <td>Chocolate</td>
+                    <td>Médio</td>
+                    <td>R$ 45,00</td>
+                </tr>
+
+                <tr>
+                    <td>Morango</td>
+                    <td>Médio</td>
+                    <td>R$ 50,00</td>
+                </tr>
+
+                <tr>
+                    <td>Red Velvet</td>
+                    <td>Grande</td>
+                    <td>R$ 70,00</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Faça seu Pedido</h2>
+
+            <form>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" required>
+
+                <label for="bolo">Escolha o bolo:</label>
+                <select id="bolo">
+                    <option>Chocolate</option>
+                    <option>Morango</option>
+                    <option>Red Velvet</option>
+                    <option>Cenoura</option>
+                </select>
+
+                <label for="mensagem">Observações:</label>
+                <textarea id="mensagem" rows="4"></textarea>
+
+                <button type="submit">Enviar Pedido</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Doce Sabor - Todos os direitos reservados. By Hemily Cavalcante - (88)997921508 ou </p>
+		<a href="https://wa.me/5588997921508?text=oi">clique aqui</a>
+    </footer>
+
+</body>
+</html>
